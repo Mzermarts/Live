@@ -1,0 +1,517 @@
+{
+  "schema": 1,
+  "portfolioScope": "partial",
+  "projects": [
+    {
+      "id": "N001",
+      "title": "Power Importer",
+      "status": "running",
+      "progressScope": "partial",
+      "children": [
+        {
+          "id": "N002",
+          "title": "Préparer le démonstrateur",
+          "status": "done",
+          "children": [
+            {
+              "id": "N003",
+              "title": "Tester un import simple",
+              "status": "done",
+              "children": []
+            },
+            {
+              "id": "N004",
+              "title": "Contrôler les informations associées",
+              "status": "done",
+              "children": []
+            },
+            {
+              "id": "N005",
+              "title": "Tester la réutilisation des données",
+              "status": "done",
+              "children": []
+            },
+            {
+              "id": "N006",
+              "title": "Ajouter les commandes facultatives",
+              "status": "done",
+              "children": []
+            },
+            {
+              "id": "N007",
+              "title": "Vérifier les fonctions existantes",
+              "status": "done",
+              "children": []
+            },
+            {
+              "id": "N008",
+              "title": "Préparer une version d’essai",
+              "status": "done",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "N009",
+          "title": "Préparer et tester l’installation",
+          "status": "done",
+          "children": [
+            {
+              "id": "N010",
+              "title": "Vérifier l’installation et la compatibilité",
+              "status": "done",
+              "children": [
+                {
+                  "id": "N011",
+                  "title": "Vérifier l’installation et la compatibilité",
+                  "status": "done",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "N012",
+          "title": "Valider le parcours d’import",
+          "status": "running",
+          "children": [
+            {
+              "id": "N013",
+              "title": "Tester l’interface",
+              "status": "done",
+              "children": []
+            },
+            {
+              "id": "N014",
+              "title": "Activer l’accès depuis l’outil associé",
+              "status": "not_started",
+              "children": []
+            },
+            {
+              "id": "N015",
+              "title": "Récupérer un modèle 3D",
+              "status": "done",
+              "children": []
+            },
+            {
+              "id": "N016",
+              "title": "Relier les commandes et importer le modèle",
+              "status": "done",
+              "children": []
+            },
+            {
+              "id": "N017",
+              "title": "Faire valider les commandes par un utilisateur",
+              "status": "not_started",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N018",
+      "title": "AMZ DAZ to Web Studio",
+      "status": "running",
+      "progressScope": "partial",
+      "children": [
+        {
+          "id": "N019",
+          "title": "Recenser les prérequis",
+          "status": "unknown",
+          "children": [
+            {
+              "id": "N020",
+              "title": "Recenser les prérequis",
+              "status": "unknown",
+              "children": [
+                {
+                  "id": "N021",
+                  "title": "Recenser les prérequis",
+                  "status": "unknown",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "N022",
+          "title": "Concevoir les maquettes",
+          "status": "unknown",
+          "children": [
+            {
+              "id": "N023",
+              "title": "Concevoir les maquettes",
+              "status": "unknown",
+              "children": [
+                {
+                  "id": "N024",
+                  "title": "Concevoir les maquettes",
+                  "status": "unknown",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "N025",
+          "title": "Prévisualiser et orienter les objets",
+          "status": "unknown",
+          "children": [
+            {
+              "id": "N026",
+              "title": "Prévisualiser et orienter les objets",
+              "status": "unknown",
+              "children": [
+                {
+                  "id": "N027",
+                  "title": "Prévisualiser et orienter les objets",
+                  "status": "unknown",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "N028",
+          "title": "Régler le rendu de la scène",
+          "status": "unknown",
+          "children": [
+            {
+              "id": "N029",
+              "title": "Régler le rendu de la scène",
+              "status": "unknown",
+              "children": [
+                {
+                  "id": "N030",
+                  "title": "Régler le rendu de la scène",
+                  "status": "unknown",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "N031",
+          "title": "Vérifier la conversion et la lecture web",
+          "status": "unknown",
+          "children": [
+            {
+              "id": "N032",
+              "title": "Vérifier la conversion et la lecture web",
+              "status": "unknown",
+              "children": [
+                {
+                  "id": "N033",
+                  "title": "Vérifier la conversion et la lecture web",
+                  "status": "unknown",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "N034",
+          "title": "Configurer les interactions",
+          "status": "unknown",
+          "children": [
+            {
+              "id": "N035",
+              "title": "Configurer les interactions",
+              "status": "unknown",
+              "children": [
+                {
+                  "id": "N036",
+                  "title": "Configurer les interactions",
+                  "status": "unknown",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "N037",
+          "title": "Assembler, tester et préparer la livraison",
+          "status": "unknown",
+          "children": [
+            {
+              "id": "N038",
+              "title": "Assembler, tester et préparer la livraison",
+              "status": "unknown",
+              "children": [
+                {
+                  "id": "N039",
+                  "title": "Assembler, tester et préparer la livraison",
+                  "status": "unknown",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N040",
+      "title": "AMZ Cloths Generator",
+      "status": "unknown",
+      "progressScope": "partial",
+      "children": [
+        {
+          "id": "N041",
+          "title": "Tester sur des modèles de démonstration",
+          "status": "done",
+          "children": []
+        },
+        {
+          "id": "N042",
+          "title": "Valider sur un modèle de référence",
+          "status": "unknown",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "N043",
+      "title": "MZERMARTS AI Operations",
+      "status": "running",
+      "progressScope": "partial",
+      "children": [
+        {
+          "id": "N044",
+          "title": "Préparer les espaces de travail",
+          "status": "done",
+          "children": [
+            {
+              "id": "N045",
+              "title": "Vérifier les espaces créés",
+              "status": "done",
+              "children": [
+                {
+                  "id": "N046",
+                  "title": "Vérifier les espaces créés",
+                  "status": "done",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "N047",
+          "title": "Tester la coordination",
+          "status": "done",
+          "children": [
+            {
+              "id": "N048",
+              "title": "Vérifier la transmission sans doublon",
+              "status": "done",
+              "children": [
+                {
+                  "id": "N049",
+                  "title": "Vérifier la transmission sans doublon",
+                  "status": "done",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "N050",
+          "title": "Évaluer les outils disponibles",
+          "status": "unknown",
+          "children": [
+            {
+              "id": "N051",
+              "title": "Tester le passage entre postes",
+              "status": "unknown",
+              "children": [
+                {
+                  "id": "N052",
+                  "title": "Tester le passage entre postes",
+                  "status": "unknown",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N053",
+      "title": "AMZ Live Sequencer",
+      "status": "done",
+      "progressScope": "complete",
+      "children": [
+        {
+          "id": "N054",
+          "title": "Rassembler les données de suivi",
+          "status": "done",
+          "children": [
+            {
+              "id": "N055",
+              "title": "Rassembler les données de suivi",
+              "status": "done",
+              "children": [
+                {
+                  "id": "N056",
+                  "title": "Rassembler les données de suivi",
+                  "status": "done",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "N057",
+          "title": "Construire les vues et les filtres",
+          "status": "done",
+          "children": [
+            {
+              "id": "N058",
+              "title": "Construire les vues et les filtres",
+              "status": "done",
+              "children": [
+                {
+                  "id": "N059",
+                  "title": "Construire les vues et les filtres",
+                  "status": "done",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "N060",
+          "title": "Vérifier le fonctionnement et la confidentialité",
+          "status": "done",
+          "children": [
+            {
+              "id": "N061",
+              "title": "Vérifier le fonctionnement et la confidentialité",
+              "status": "done",
+              "children": [
+                {
+                  "id": "N062",
+                  "title": "Vérifier le fonctionnement et la confidentialité",
+                  "status": "done",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "N063",
+          "title": "Préparer la distribution et sa documentation",
+          "status": "done",
+          "children": [
+            {
+              "id": "N064",
+              "title": "Préparer la distribution et sa documentation",
+              "status": "done",
+              "children": [
+                {
+                  "id": "N065",
+                  "title": "Préparer la distribution et sa documentation",
+                  "status": "done",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "N066",
+      "title": "AuditMachine",
+      "status": "running",
+      "progressScope": "partial",
+      "children": []
+    },
+    {
+      "id": "N067",
+      "title": "Consolidation du pilotage",
+      "status": "blocked",
+      "progressScope": "partial",
+      "children": []
+    },
+    {
+      "id": "N068",
+      "title": "Unreal Engine 5.9",
+      "status": "paused",
+      "progressScope": "partial",
+      "children": [
+        {
+          "id": "N069",
+          "title": "Établir la version de référence",
+          "status": "done",
+          "children": [
+            {
+              "id": "N070",
+              "title": "Enregistrer la version initiale",
+              "status": "done",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "N071",
+          "title": "Évaluer le fonctionnement",
+          "status": "paused",
+          "children": [
+            {
+              "id": "N072",
+              "title": "Définir le cas de référence",
+              "status": "not_started",
+              "children": []
+            },
+            {
+              "id": "N073",
+              "title": "Préparer les conditions de test",
+              "status": "not_started",
+              "children": []
+            },
+            {
+              "id": "N074",
+              "title": "Exécuter les essais",
+              "status": "not_started",
+              "children": []
+            },
+            {
+              "id": "N075",
+              "title": "Comparer les résultats",
+              "status": "not_started",
+              "children": []
+            },
+            {
+              "id": "N076",
+              "title": "Explorer les pistes complémentaires",
+              "status": "not_started",
+              "children": []
+            },
+            {
+              "id": "N077",
+              "title": "Rédiger le bilan",
+              "status": "not_started",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-15"
+}

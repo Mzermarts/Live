@@ -1,26 +1,15 @@
 <!doctype html>
-<html lang="fr">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="MZERMARTS Live, espace de consultation et documentation.">
-  <title>Live Sequencer | MZERMARTS</title>
-  <link rel="stylesheet" href="../assets/live.css">
-</head>
-<body>
-  <main>
-    <header>
-      <h1 class="wordmark">MZERMARTS <b>/ LIVE</b></h1>
-      <p class="eyebrow">Du pixel à l’infrastructure…</p>
-    </header>
-    <nav aria-label="Navigation"><a href="../">← Accueil Live</a></nav>
-    <article class="detail">
-      <span class="badge">Documentation</span>
-      <h2>Live Sequencer</h2>
-      <p>Cette rubrique est réservée à Live Sequencer. Aucun flux en direct n’y est disponible.</p>
-      <p lang="en" class="translation">This section is reserved for Live Sequencer. No live feed is available here.</p>
-    </article>
-    <footer><p>MZERMARTS · Espace documentaire <span aria-hidden="true">/</span> <span lang="en">Documentation</span></p></footer>
-  </main>
-</body>
-</html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Live Sequencer · MZERMARTS</title>
+<link rel="stylesheet" href="sequencer.css"><script defer src="sequencer.js"></script>
+<header class="top"><a href="../" class="logo">MZERMARTS <b>/ LIVE</b></a><button id="theme">Thème clair</button></header>
+<main><section class="hero"><div><div class="caps eyebrow">SUIVI DE PROJETS · TEST PUBLIC</div><h1>Live Sequencer</h1>
+<p>Ouvrez un projet pour consulter ses étapes.</p></div>
+<div class="fresh"><strong id="date">Chargement…</strong><div id="refreshState" role="status"></div>
+<div class="inline"><button id="refresh">Actualiser</button><select id="interval" aria-label="Actualisation automatique"><option value="0">Arrêt</option><option value="30">30 s</option><option selected value="60">1 min</option><option value="300">5 min</option></select></div></div></section>
+<section class="cards" id="stats" aria-label="Synthèse"></section>
+<div class="inline"><input type="search" id="q" placeholder="Rechercher un projet ou une étape" aria-label="Recherche"><select id="filter" aria-label="État du projet"><option value="">Tous les états</option></select><button id="expand">Tout déplier</button></div>
+<p class="muted" id="total"></p><section id="list"></section>
+<p class="muted">Les étapes affichées peuvent couvrir une partie du projet. Un état non renseigné ne signifie pas que le travail reste à faire.</p></main>
+<footer><a href="../">← Accueil Live</a> MZERMARTS</footer></html>

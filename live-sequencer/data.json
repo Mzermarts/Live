@@ -1,5 +1,6 @@
 {
   "schema": 1,
+  "date": "2026-12-16",
   "portfolioScope": "partial",
   "projects": [
     {
@@ -436,17 +437,73 @@
     },
     {
       "id": "N066",
-      "title": "AuditMachine",
-      "status": "running",
+      "title": "AuditMachine · version opérationnelle",
+      "status": "done",
       "progressScope": "partial",
-      "children": []
+      "children": [
+        {
+          "id": "N078",
+          "title": "Valider le fonctionnement de l’exécutable en conditions réelles",
+          "status": "done",
+          "children": []
+        },
+        {
+          "id": "N079",
+          "title": "Produire trois dossiers de résultats d’audit",
+          "status": "done",
+          "children": []
+        },
+        {
+          "id": "N080",
+          "title": "Utiliser un rapport pour compléter une fiche technique",
+          "status": "done",
+          "children": []
+        },
+        {
+          "id": "N081",
+          "title": "Vérifier le fonctionnement sur un autre équipement",
+          "status": "not_started",
+          "children": []
+        },
+        {
+          "id": "N082",
+          "title": "Améliorer l’interface et la gestion des rapports",
+          "status": "not_started",
+          "children": []
+        }
+      ]
     },
     {
       "id": "N067",
       "title": "Consolidation du pilotage",
       "status": "blocked",
       "progressScope": "partial",
-      "children": []
+      "children": [
+        {
+          "id": "N083",
+          "title": "Vérifier les restaurations",
+          "status": "done",
+          "children": []
+        },
+        {
+          "id": "N084",
+          "title": "Valider la compatibilité",
+          "status": "done",
+          "children": []
+        },
+        {
+          "id": "N085",
+          "title": "Rapprocher les suivis existants",
+          "status": "done",
+          "children": []
+        },
+        {
+          "id": "N086",
+          "title": "Finaliser l’intégration et contrôler les redirections",
+          "status": "blocked",
+          "children": []
+        }
+      ]
     },
     {
       "id": "N068",
@@ -512,6 +569,5 @@
         }
       ]
     }
-  ],
-  "date": "2026-12-15"
+  ]
 }
